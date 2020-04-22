@@ -14,7 +14,6 @@ npm install mongoose
 npm install express --save
 ```
 
-
 Now kill any process running on port=30001
 First find the PID using this command
 ```zsh
@@ -39,4 +38,10 @@ npm start
 The index page of the application will be displayed.
 
 
+If you run into any issues with react
+run the following command to get details about the vulnerabilities 
+```zsh
+npm audit
+```
+If there are any vulnerabilities present, it will show the details and also the commands to fix the vulnerabilities 
 
